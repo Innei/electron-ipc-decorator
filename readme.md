@@ -372,6 +372,6 @@ Ensure your `tsconfig.json` has decorator support enabled:
 
 ## License
 
-2025 © Innei, Released under the MIT License.
+2027 © Innei, Released under the MIT License.
 
 > [Personal Website](https://innei.in/) · GitHub [@Innei](https://github.com/innei/)
